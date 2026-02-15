@@ -18,4 +18,4 @@
 
 
 ## 문의
-문제 해결이 안 되면 문제점에 문의하세요.
+문제 해결이 안 되면 [문제점](https://github.com/arexmado3-logo/site-os/issues)에 문의하세요.
